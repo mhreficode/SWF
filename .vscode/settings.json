@@ -1,0 +1,12 @@
+{
+  "chat.useAgentSkills": true,
+  "chat.agent.enabled": true,
+  "chat.customAgents.enabled": true,
+  "chat.hooks.enabled": true,
+  "chat.hooks.showWarnings": true,
+  "chat.tools.autoApprove": false,
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "files.exclude": {
+    "**/.swf/runs/**/_merge_repo": true
+  }
+}

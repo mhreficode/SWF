@@ -1,0 +1,31 @@
+# Software Factory (SWF) runtime & scratch artifacts
+.swf/
+.scratch/
+
+# Optional local workshop testbed checkout (separate git repo)
+AccessHub/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / Vitest caches
+node_modules/
+.vite/
+
+# Local environment & secret files
+.env
+.env.*
+!.env.example
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

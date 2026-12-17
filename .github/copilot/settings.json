@@ -1,0 +1,8 @@
+{
+  "customAgents": {
+    "defaultLocalOnly": true
+  },
+  "disableAllHooks": false,
+  "includeCoAuthoredBy": false,
+  "memory": false
+}

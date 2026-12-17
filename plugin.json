@@ -1,0 +1,8 @@
+{
+  "name": "swf",
+  "version": "1.0.0",
+  "description": "End-to-end Software Factory (SWF) lifecycle plugin: validated milestone Playbooks, Build -> Review -> Test with automated failure re-planning, deterministic guardrails, and Stage 4 Remote Copilot PR review & gated merge.",
+  "skills": ".github/skills",
+  "agents": ".github/agents",
+  "hooks": ".github/hooks/swf-guards.json"
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 \"$COPILOT_HOOK_DIR/../../hooks/swf_hook.py\"",
+        "timeoutSec": 15
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 \"$COPILOT_HOOK_DIR/../../hooks/swf_hook.py\" --post",
+        "timeoutSec": 10
+      }
+    ],
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "python3 \"$COPILOT_HOOK_DIR/../../hooks/swf_hook.py\" --session-start",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
